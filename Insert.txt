@@ -1,0 +1,27 @@
+Insert
+-- Clientes
+INSERT INTO clientes VALUES
+(101, 'Empresa Alfa', 'Corporativo', 'Norte'),
+(102, 'Empresa Beta', 'Pyme', 'Centro'),
+(103, 'Empresa Gamma', 'Corporativo', 'Sur');
+
+-- Productos
+INSERT INTO productos VALUES
+(201, 'Producto A', 'Industrial'),
+(202, 'Producto B', 'Servicios'),
+(203, 'Producto C', 'Industrial');
+
+-- Ventas
+INSERT INTO ventas VALUES
+(1, '2024-01-15', 101, 201, 'Juan Perez', 10, 500000, 480000),
+(2, '2024-02-18', 102, 202, 'Ana Soto', 8, 420000, 400000),
+(3, '2024-03-20', 103, 203, 'Carlos Diaz', 6, 380000, 400000),
+(4, '2024-04-10', 101, 201, 'Juan Perez', 12, 620000, 600000),
+(5, '2024-05-12', 102, 202, 'Ana Soto', 7, 390000, 420000),
+(6, '2024-06-18', 103, 203, 'Carlos Diaz', 9, 450000, 430000),
+(7, '2024-07-20', 101, 201, 'Juan Perez', 11, 580000, 560000),
+(8, '2024-08-05', 102, 202, 'Ana Soto', 5, 300000, 350000),
+(9, '2024-09-14', 103, 203, 'Carlos Diaz', 8, 420000, 400000),
+(10,'2024-10-20', 101, 201, 'Juan Perez', 14, 700000, 650000),
+(11,'2024-11-08', 102, 202, 'Ana Soto', 6, 360000, 380000),
+(12,'2024-12-12', 103, 203, 'Carlos Diaz', 7, 410000, 390000);
